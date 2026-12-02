@@ -818,3 +818,55 @@ main { flex: 1 0 auto; }
   white-space: nowrap;
 }
 .case-modal section[id^="q"]:not(#q1) > .eyebrow { margin-bottom: var(--s-2); }
+
+/* ---- Web visualizations (web-viz.html) ---- */
+.viz { margin: 0 0 var(--s-3); }
+.viz-plot { position: relative; width: 100%; }
+.viz-plot canvas { display: block; }
+.viz-plot--lib { height: clamp(320px, 50vw, 460px); }
+.viz figcaption { margin-top: var(--s-2); font-size: var(--t-label); color: var(--muted); max-width: 66ch; }
+.viz-error { font-size: var(--t-ui); color: var(--muted); padding: var(--s-3) 0; }
+
+.viz-tip {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  background: var(--ink);
+  color: var(--on-dark);
+  padding: 12px var(--s-2);
+  border-radius: 2px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  min-width: 180px;
+}
+.viz-tip strong { display: block; font-weight: 500; }
+.viz-tip > span { display: block; color: var(--on-dark-muted); margin-bottom: var(--s-1); }
+.viz-tip dl > div { display: flex; justify-content: space-between; gap: var(--s-2); }
+.viz-tip dt { color: var(--on-dark-muted); }
+
+.viz-filter { display: flex; flex-wrap: wrap; gap: 0 var(--s-3); margin-bottom: var(--s-2); }
+.viz-filter button {
+  font: inherit;
+  font-size: var(--t-ui);
+  background: none;
+  border: 0;
+  color: var(--muted);
+  padding: 10px 0;
+  min-height: 44px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition: color 200ms var(--ease), text-decoration-color 200ms var(--ease);
+}
+.viz-filter button:hover { color: var(--ink); }
+.viz-filter button[aria-pressed="true"] { color: var(--ink); text-decoration-color: var(--accent); }
+
+.viz-data { margin-bottom: var(--s-4); font-size: var(--t-ui); }
+.viz-data summary { cursor: pointer; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 4px; min-height: 44px; display: flex; align-items: center; width: fit-content; }
+.viz-data summary:hover { text-decoration-color: var(--accent); }
+.viz-table-wrap { overflow-x: auto; max-height: 420px; overflow-y: auto; margin-top: var(--s-2); }
+.viz-data table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.viz-data th { text-align: left; font-size: var(--t-label); font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); position: sticky; top: 0; background: var(--paper); }
+.viz-data th, .viz-data td { padding: var(--s-1) var(--s-2) var(--s-1) 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+code { font-size: 0.9em; }

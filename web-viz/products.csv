@@ -1,0 +1,61 @@
+sku,product,category,room,table,chair_style,configuration,chairs,price_usd,cost_usd,gross_profit_usd,gross_margin_pct
+oak-waterfall-console,Cascata,Console,living,,,Single item,,349.00,115.00,234.00,67.0
+reclaimed-timber-console,Granaio,Console,living,,,Single item,,499.00,165.00,334.00,66.9
+driftwood-drawer-console,Riva,Console,living,,,Single item,,579.00,192.00,387.00,66.8
+charcoal-shelf-console,Bottega,Console,living,,,Single item,,579.00,193.00,386.00,66.7
+curved-back-dining-chair,Accomodati,Dining chair,dining,,,Single item,,139.50,40.00,99.50,71.3
+barrel-dining-chair,Abbraccio,Dining chair,dining,,,Single item,,189.50,79.00,110.50,58.3
+boucle-dining-chair,Riccio,Dining chair,dining,,,Single item,,199.00,76.39,122.61,61.6
+swivel-dining-chair,Porcino,Dining chair,dining,,,Single item,,299.00,146.87,152.13,50.9
+cornice-dining-chair,Cornice,Dining chair,dining,,,Single item,,139.50,52.50,87.00,62.4
+walnut-task-chair,Guscio,Office chair,office,,,Single item,,249.00,160.00,89.00,35.7
+gold-velvet-chair,Velluto,Office chair,office,,,Single item,,199.00,120.00,79.00,39.7
+shell-desk-chair,Petalo,Office chair,office,,,Single item,,149.00,90.00,59.00,39.6
+recliner-office-chair,Riposo,Office chair,office,,,Single item,,219.00,135.00,84.00,38.4
+executive-desk-chair,Direttore,Office chair,office,,,Single item,,199.00,120.00,79.00,39.7
+fabric-lounge-chair,Salotto,Office chair,office,,,Single item,,329.00,205.00,124.00,37.7
+black-pedestal-desk,Notaio,Desk,office,,,Single item,,899.00,270.00,629.00,70.0
+oak-cabinet-desk,Quercia,Desk,office,,,Single item,,849.00,255.00,594.00,70.0
+reclaimed-timber-desk,Fienile,Desk,office,,,Single item,,649.00,175.00,474.00,73.0
+grey-l-desk,Angolo,Desk,office,,,Single item,,749.00,210.00,539.00,72.0
+l-desk-hutch,Libreria,Desk,office,,,Single item,,949.00,260.00,689.00,72.6
+slatted-oak-desk,Scrittoio,Desk,office,,,Single item,,549.00,180.00,369.00,67.2
+arco-porcino-dining-set-4,Arco with Porcino,Dining set,dining,Arco,Porcino,Table + 4 chairs,4,2199.00,999.78,1199.22,54.5
+arco-porcino-dining-set-6,Arco with Porcino,Dining set,dining,Arco,Porcino,Table + 6 chairs,6,2649.00,1293.52,1355.48,51.2
+arco-porcino-dining-set-8,Arco with Porcino,Dining set,dining,Arco,Porcino,Table + 8 chairs,8,3099.00,1587.26,1511.74,48.8
+tamburo-riccio-dining-set-4,Tamburo with Riccio,Dining set,dining,Tamburo,Riccio,Table + 4 chairs,4,1259.00,465.15,793.85,63.1
+tamburo-riccio-dining-set-6,Tamburo with Riccio,Dining set,dining,Tamburo,Riccio,Table + 6 chairs,6,1529.00,617.93,911.07,59.6
+crocevia-dining-set-4,Crocevia,Dining set,dining,Crocevia,Accomodati,Table + 4 chairs,4,969.00,307.00,662.00,68.3
+ellisse-abbraccio-dining-set-4,Ellisse with Abbraccio,Dining set,dining,Ellisse,Abbraccio,Table + 4 chairs,4,1319.00,506.00,813.00,61.6
+ellisse-abbraccio-dining-set-6,Ellisse with Abbraccio,Dining set,dining,Ellisse,Abbraccio,Table + 6 chairs,6,1569.00,664.00,905.00,57.7
+ellisse-abbraccio-dining-set-8,Ellisse with Abbraccio,Dining set,dining,Ellisse,Abbraccio,Table + 8 chairs,8,1829.00,822.00,1007.00,55.1
+arco-riccio-dining-set-4,Arco with Riccio,Dining set,dining,Arco,Riccio,Table + 4 chairs,4,1859.00,717.86,1141.14,61.4
+arco-riccio-dining-set-6,Arco with Riccio,Dining set,dining,Arco,Riccio,Table + 6 chairs,6,2129.00,870.64,1258.36,59.1
+arco-riccio-dining-set-8,Arco with Riccio,Dining set,dining,Arco,Riccio,Table + 8 chairs,8,2409.00,1023.42,1385.58,57.5
+tamburo-porcino-dining-set-4,Tamburo with Porcino,Dining set,dining,Tamburo,Porcino,Table + 4 chairs,4,1619.00,747.07,871.93,53.9
+tamburo-porcino-dining-set-6,Tamburo with Porcino,Dining set,dining,Tamburo,Porcino,Table + 6 chairs,6,2069.00,1040.81,1028.19,49.7
+crocevia-riccio-dining-set-4,Crocevia with Riccio,Dining set,dining,Crocevia,Riccio,Table + 4 chairs,4,1209.00,452.56,756.44,62.6
+ellisse-porcino-dining-set-4,Ellisse with Porcino,Dining set,dining,Ellisse,Porcino,Table + 4 chairs,4,1719.00,777.48,941.52,54.8
+ellisse-porcino-dining-set-6,Ellisse with Porcino,Dining set,dining,Ellisse,Porcino,Table + 6 chairs,6,2169.00,1071.22,1097.78,50.6
+ellisse-porcino-dining-set-8,Ellisse with Porcino,Dining set,dining,Ellisse,Porcino,Table + 8 chairs,8,2629.00,1364.96,1264.04,48.1
+tamburo-accomodati-dining-set-4,Tamburo with Accomodati,Dining set,dining,Tamburo,Accomodati,Table + 4 chairs,4,1019.00,319.59,699.41,68.6
+tamburo-accomodati-dining-set-6,Tamburo with Accomodati,Dining set,dining,Tamburo,Accomodati,Table + 6 chairs,6,1169.00,399.59,769.41,65.8
+crocevia-abbraccio-dining-set-4,Crocevia with Abbraccio,Dining set,dining,Crocevia,Abbraccio,Table + 4 chairs,4,1169.00,463.00,706.00,60.4
+ellisse-riccio-dining-set-4,Ellisse with Riccio,Dining set,dining,Ellisse,Riccio,Table + 4 chairs,4,1359.00,495.56,863.44,63.5
+ellisse-riccio-dining-set-6,Ellisse with Riccio,Dining set,dining,Ellisse,Riccio,Table + 6 chairs,6,1629.00,648.34,980.66,60.2
+ellisse-riccio-dining-set-8,Ellisse with Riccio,Dining set,dining,Ellisse,Riccio,Table + 8 chairs,8,1909.00,801.12,1107.88,58.0
+tamburo-abbraccio-dining-set-4,Tamburo with Abbraccio,Dining set,dining,Tamburo,Abbraccio,Table + 4 chairs,4,1219.00,475.59,743.41,61.0
+tamburo-abbraccio-dining-set-6,Tamburo with Abbraccio,Dining set,dining,Tamburo,Abbraccio,Table + 6 chairs,6,1469.00,633.59,835.41,56.9
+crocevia-porcino-dining-set-4,Crocevia with Porcino,Dining set,dining,Crocevia,Porcino,Table + 4 chairs,4,1569.00,734.48,834.52,53.2
+ellisse-dining-set-4,Ellisse with Accomodati,Dining set,dining,Ellisse,Accomodati,Table + 4 chairs,4,1119.00,350.00,769.00,68.7
+ellisse-dining-set-6,Ellisse with Accomodati,Dining set,dining,Ellisse,Accomodati,Table + 6 chairs,6,1269.00,430.00,839.00,66.1
+ellisse-dining-set-8,Ellisse with Accomodati,Dining set,dining,Ellisse,Accomodati,Table + 8 chairs,8,1419.00,510.00,909.00,64.1
+carbone-dining-set-4,Carbone with Cornice,Dining set,dining,Carbone,Cornice,Table + 4 chairs,4,1119.00,385.00,734.00,65.6
+carbone-dining-set-6,Carbone with Cornice,Dining set,dining,Carbone,Cornice,Table + 6 chairs,6,1269.00,490.00,779.00,61.4
+rifugio-modular-sectional,Rifugio,Sofa,living,,,Single item,,1979.99,777.64,1202.35,60.7
+nuvola-cloud-sectional,Nuvola,Sofa,living,,,Single item,,1599.00,626.73,972.27,60.8
+arco-table,Arco table,Dining table,dining,Arco,,Table only,0,1299.00,412.30,886.70,68.3
+tamburo-table,Tamburo table,Dining table,dining,Tamburo,,Table only,0,699.00,159.59,539.41,77.2
+crocevia-table,Crocevia table,Dining table,dining,Crocevia,,Table only,0,649.00,147.00,502.00,77.3
+ellisse-table,Ellisse table,Dining table,dining,Ellisse,,Table only,0,799.00,190.00,609.00,76.2
+carbone-table,Carbone table,Dining table,dining,Carbone,,Table only,0,799.00,175.00,624.00,78.1
