@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -33,7 +33,7 @@
       <a href="analysis.html" class="link">Back to all analysis</a>
       <p class="eyebrow">JavaScript · INFO 3402</p>
       <h1 class="title">Product pricing and margin</h1>
-      <p class="lede">A real furniture catalog's prices and costs, used to answer three business questions. Open any chart to explore it and see the finding behind it.</p>
+      <p class="lede">A real furniture catalog's prices and costs, used to find where the store is leaving margin on the table, what it is worth and how to fix it. Open any chart to explore it and see the finding behind it.</p>
       <div class="actions">
         <a href="#prep" class="btn-outline" data-modal="prep">Context and preparation</a>
       </div>
@@ -44,23 +44,23 @@
         <ol class="chart-grid">
           <li>
             <a href="#v1" class="chart-tile" data-modal="v1">
-              <span class="chart-tile-media"><img src="web-viz/thumb-1.png?v=2" alt="" loading="eager"></span>
+              <span class="chart-tile-media"><img src="web-viz/thumb-1.png?v=5" alt="" loading="eager"></span>
               <span class="chart-tile-num">01 · SVG</span>
-              <span class="chart-tile-q">Which product categories earn the highest gross margin?</span>
+              <span class="chart-tile-q">Which <mark class="hl">product category</mark> is priced furthest below the store's <mark class="hl">typical margin</mark>?</span>
             </a>
           </li>
           <li>
             <a href="#v2" class="chart-tile" data-modal="v2">
-              <span class="chart-tile-media"><img src="web-viz/thumb-2.png?v=2" alt="" loading="eager"></span>
+              <span class="chart-tile-media"><img src="web-viz/thumb-2.png?v=6" alt="" loading="eager"></span>
               <span class="chart-tile-num">02 · Canvas</span>
-              <span class="chart-tile-q">Do the highest margin products also earn the most profit per sale?</span>
+              <span class="chart-tile-q">How much more would each <mark class="hl">office chair</mark> earn per sale at the store's <mark class="hl">typical margin of 62%</mark>?</span>
             </a>
           </li>
           <li>
             <a href="#v3" class="chart-tile" data-modal="v3">
-              <span class="chart-tile-media"><img src="web-viz/thumb-3.png?v=2" alt="" loading="eager"></span>
+              <span class="chart-tile-media"><img src="web-viz/thumb-3.png?v=11" alt="" loading="eager"></span>
               <span class="chart-tile-num">03 · Chart.js</span>
-              <span class="chart-tile-q">How does adding chairs change a dining set's margin?</span>
+              <span class="chart-tile-q">Once office chairs are <mark class="hl">repriced</mark>, which <mark class="hl">product category</mark> has the <mark class="hl">lowest margin</mark>?</span>
             </a>
           </li>
         </ol>
@@ -74,9 +74,10 @@
           <dl class="spec">
             <div><dt>Context</dt><dd>INFO 3402, University of Colorado Boulder</dd></div>
             <div><dt>Data</dt><dd>I did the pricing and cost analysis for a colleague's online furniture store, and they agreed to let me share it. Every price and cost on this page is what the store actually charges and pays. <a class="link" href="web-viz/products.csv" download>Download the CSV</a></dd></div>
-            <div><dt>Preparation</dt><dd>The store keeps its catalog as a JSON file with prices in cents. I converted it into a single CSV in US dollars with one row per thing a customer can buy: 23 single items, 5 dining tables sold on their own, and 15 dining sets in every chair count offered (4, 6 or 8), for 60 rows. A set's cost is the table cost plus the chair cost times the number of chairs.</dd></div>
+            <div><dt>The question behind the questions</dt><dd>Where is this catalog leaving margin on the table, and what should the store do about it? Question 01 finds the weakest category, 02 measures what closing its gap to the typical margin is worth, and 03 applies that fix and finds the next weakest category to work on.</dd></div>
+            <div><dt>Preparation</dt><dd>The store keeps its catalog as a JSON file with prices in cents. I converted it into a single CSV in US dollars with one row per thing a customer can buy: 24 single items, 6 dining tables sold on their own, and 16 dining sets in every chair count offered (4, 6 or 8), for 65 rows. A set's cost is the table cost plus the chair cost times the number of chairs.</dd></div>
             <div><dt>Columns</dt><dd>sku · product · category · room · table · chair_style · configuration · chairs · price_usd · cost_usd · gross_profit_usd · gross_margin_pct</dd></div>
-            <div><dt>Definitions</dt><dd>Gross profit is price minus cost. Gross margin is gross profit as a share of price. Shipping, payment fees and returns are not in the data, so these are product level margins only.</dd></div>
+            <div><dt>Definitions</dt><dd>Gross profit is price minus cost. Gross margin is gross profit as a share of price. The typical margin is the median of the 24 single items, 62.0%. I used the median rather than the average (58.4%) so a few outliers cannot drag the benchmark around. The median includes the office chairs themselves, which pulls it down: without them it would be 66.9%. Keeping them in makes 62.0% the cautious benchmark, so the gaps on this page are, if anything, understated. Shipping, payment fees and returns are not in the data, and there are no sales volumes, so every figure is per sale, not a forecast of total profit.</dd></div>
           </dl>
         </div>
       </section>
@@ -84,15 +85,15 @@
       <section id="v1" class="case-block reveal">
         <p class="eyebrow">01 · SVG</p>
         <div>
-          <h2 class="heading">Which product categories earn the highest gross margin?</h2>
+          <h2 class="heading">Which <mark class="hl">product category</mark> is priced furthest below the store's <mark class="hl">typical margin</mark>?</h2>
           <figure class="viz">
             <div class="viz-plot" id="viz-svg"></div>
-            <figcaption>Each dot is one product or set size. The green rule marks the category average.</figcaption>
+            <figcaption>Average gross margin of each category. The dashed line is the catalog's typical margin, the median of all single items. The category furthest below it is in orange.</figcaption>
           </figure>
           <details class="viz-data"><summary>View the data</summary><div class="viz-table-wrap"><table id="table-svg"></table></div></details>
           <dl class="spec">
-            <div><dt>Finding</dt><dd>Dining tables sold on their own earn the most, averaging 75.4%, followed by desks at 70.8% and consoles at 66.8%. Office chairs are the outlier: every one sits between 35.7% and 39.7%, about half the margin of a desk, even though both are sold for the same room.</dd></div>
-            <div><dt>Built with</dt><dd>Plain SVG drawn from JavaScript with <code>createElementNS</code>, no library. Categories are sorted by average margin, dots are offset slightly so equal values stay visible, and the chart redraws at the width of the screen.</dd></div>
+            <div><dt>Finding</dt><dd>Office chairs. They average 38.5%, 23.5 points below the catalog's typical margin of 62.0%, and all six sit under 40%. Every other category lands within 9 points of the median. The reason is the pricing rule: office chairs are priced at about 1.6 times cost, while desks sold for the same room are priced at 3.0 to 3.7 times cost. That makes office chairs the first place to look for margin.</dd></div>
+            <div><dt>Built with</dt><dd>Plain SVG drawn from JavaScript with <code>createElementNS</code>, no library. The median is calculated from the CSV, bars are sorted by average margin, and the chart redraws at the width of the screen. Hover a bar for its range and its gap to the median.</dd></div>
           </dl>
         </div>
       </section>
@@ -100,16 +101,15 @@
       <section id="v2" class="case-block reveal">
         <p class="eyebrow">02 · Canvas</p>
         <div>
-          <h2 class="heading">Do the highest margin products also earn the most profit per sale?</h2>
-          <div class="viz-filter" id="filter-canvas" role="group" aria-label="Highlight a category"></div>
+          <h2 class="heading">How much more would each <mark class="hl">office chair</mark> earn per sale at the store's <mark class="hl">typical margin of 62%</mark>?</h2>
           <figure class="viz">
             <div class="viz-plot" id="viz-canvas"><canvas></canvas></div>
-            <figcaption>Price against gross profit per sale. Dashed lines mark 40%, 60% and 75% margin: a dot above a line beats that margin.</figcaption>
+            <figcaption>Grey is the gross profit each office chair makes today. Orange is the extra profit per sale if it were priced at the store's typical margin of 62.0%, the dashed line in chart 01.</figcaption>
           </figure>
           <details class="viz-data"><summary>View the data</summary><div class="viz-table-wrap"><table id="table-canvas"></table></div></details>
           <dl class="spec">
-            <div><dt>Finding</dt><dd>No. The highest margin item, the Carbone table at 78.1%, makes $624 per sale. The Arco set with eight Porcino chairs has one of the lowest margins at 48.8% but makes $1,512, the most of anything in the catalog. Sofas and large dining sets bring in $950 to $1,500 per sale, while no office chair clears $125. Margin shows how efficiently an item is priced. Profit per sale shows which items move the business.</dd></div>
-            <div><dt>Built with</dt><dd>Plain HTML Canvas 2D, no library. Axes, grid and margin lines are drawn by hand and scaled for high resolution screens. Hover finds the nearest point to the cursor, and the category buttons redraw the chart with that category in green.</dd></div>
+            <div><dt>Finding</dt><dd>Between $88 and $210 more per chair. Selling one of each would earn $1,354 in gross profit instead of $514, more than two and a half times as much without selling a single extra unit. Every chair more than doubles its profit per sale.</dd></div>
+            <div><dt>Built with</dt><dd>Plain HTML Canvas 2D, no library. The script calculates the same median as chart 01 from the CSV, then works out each chair's new price as cost divided by one minus that margin. Bars, grid, legend and labels are drawn by hand and scaled for high resolution screens, and hover shows the before and after prices.</dd></div>
           </dl>
         </div>
       </section>
@@ -117,16 +117,15 @@
       <section id="v3" class="case-block reveal">
         <p class="eyebrow">03 · Chart.js</p>
         <div>
-          <h2 class="heading">How does adding chairs change a dining set's margin?</h2>
-          <div class="viz-filter" id="filter-lib" role="group" aria-label="Choose a table"></div>
+          <h2 class="heading">Once office chairs are <mark class="hl">repriced</mark>, which <mark class="hl">product category</mark> has the <mark class="hl">lowest margin</mark>?</h2>
           <figure class="viz">
             <div class="viz-plot viz-plot--lib" id="viz-lib"><canvas></canvas></div>
-            <figcaption>Each line is one chair style paired with the chosen table, starting from the table sold alone.</figcaption>
+            <figcaption>Average gross margin in each category with office chairs at the new price from question 02. The dark grey segment is what that price change adds, the dashed line is the typical margin recalculated after the fix, and the category that is now lowest is in orange.</figcaption>
           </figure>
           <details class="viz-data"><summary>View the data</summary><div class="viz-table-wrap"><table id="table-lib"></table></div></details>
           <dl class="spec">
-            <div><dt>Finding</dt><dd>Every chair added lowers the margin, because chairs carry a lower margin than tables. The Ellisse table alone earns 76.2%. With eight Accomodati chairs it drops to 64.1%, and with eight Porcino chairs to 48.1%. The chair style matters more than the count: four Porcino chairs (54.8%) cost more margin than eight Accomodati. Gross profit still rises with each chair, from $609 for the table alone to $1,264 with eight Porcino, so a bigger set is still the better sale in dollars.</dd></div>
-            <div><dt>Built with</dt><dd>Chart.js 4 line chart on a linear x axis fixed to the chair counts the store sells. The table buttons swap the datasets, a small custom plugin draws the chair names at the end of each line, and hovering a line turns it green.</dd></div>
+            <div><dt>Finding</dt><dd>Dining sets, at 57.2%, 5.0 points below the typical margin of 62.2% once office chairs are fixed. The cause is the set discount: a set sells for 11% to 26% less than its table and chairs would cost bought separately, 17.6% less on average. At the separate prices, the same sets would average a 64.7% margin, above the typical margin, so the discount alone explains the gap. That makes the set discount the next thing to review after the office chair price, and the way to do it is to test a smaller discount and see whether customers still buy the full set.</dd></div>
+            <div><dt>Built with</dt><dd>Chart.js 4 horizontal stacked bar chart. Office chairs are moved to the typical margin from chart 01, the median is recalculated with them at that margin, and each category average is worked out again from the CSV. The office chair gain is stacked on today's bar, and a small custom plugin draws the typical margin line and writes each value.</dd></div>
           </dl>
         </div>
       </section>
@@ -164,6 +163,6 @@
 
   <script src="main.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-  <script src="web-viz/charts.js?v=2"></script>
+  <script src="web-viz/charts.js?v=17"></script>
 </body>
 </html>
